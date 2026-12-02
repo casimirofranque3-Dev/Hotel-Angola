@@ -3,6 +3,7 @@ Este projeto apresenta uma proposta visual de uma plataforma dedicada à explora
 
 ## Tecnologias utilizadas
 -- Kotlin - Linguagem de programação.
+
 -- Jectpack Compose - Desenvolvimento da interface de usuário.
 
 ## Autor 
