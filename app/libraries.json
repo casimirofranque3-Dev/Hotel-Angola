@@ -1,0 +1,71 @@
+[
+  {
+    "artifactId": "appcompat",
+    "excludes": [],
+    "groupId": "androidx.appcompat",
+    "scope": "compile",
+    "versionName": "1.4.1"
+  },
+  {
+    "artifactId": "material",
+    "excludes": [],
+    "groupId": "com.google.android.material",
+    "scope": "compile",
+    "versionName": "1.4.0"
+  },
+  {
+    "artifactId": "constraintlayout",
+    "excludes": [],
+    "groupId": "androidx.constraintlayout",
+    "scope": "compile",
+    "versionName": "2.1.0"
+  },
+  {
+    "artifactId": "activity-compose",
+    "excludes": [
+      {
+        "artifactId": "lifecycle-common-java8",
+        "excludes": [],
+        "groupId": "androidx.lifecycle"
+      }
+    ],
+    "groupId": "androidx.activity",
+    "scope": "compile",
+    "versionName": "1.4.0"
+  },
+  {
+    "artifactId": "material",
+    "excludes": [],
+    "groupId": "androidx.compose.material",
+    "scope": "compile",
+    "versionName": "1.0.1"
+  },
+  {
+    "artifactId": "navigation-compose",
+    "excludes": [],
+    "groupId": "androidx.navigation",
+    "scope": "compile",
+    "versionName": "2.4.0-alpha10"
+  },
+  {
+    "artifactId": "material-icons-extended",
+    "excludes": [],
+    "groupId": "androidx.compose.material",
+    "scope": "compile",
+    "versionName": "1.0.1"
+  },
+  {
+    "artifactId": "foundation",
+    "excludes": [],
+    "groupId": "androidx.compose.foundation",
+    "scope": "compile",
+    "versionName": "1.0.1"
+  },
+  {
+    "artifactId": "foundation-layout",
+    "excludes": [],
+    "groupId": "androidx.compose.foundation",
+    "scope": "compile",
+    "versionName": "1.0.1"
+  }
+]
