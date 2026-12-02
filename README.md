@@ -2,9 +2,9 @@
 Este projeto apresenta uma proposta visual de uma plataforma dedicada à exploração de hotéis, atrações turísticas, aluguer de viaturas e outras opções relacionadas com o turismo em Angola. Foi desenvolvido com Kotlin e Jectpack Compose para ilustrar a experiência de utilização da plataforma.
 
 ## Tecnologias utilizadas
--- Kotlin - Linguagem de programação.
+- Kotlin - Linguagem de programação.
 
--- Jectpack Compose - Desenvolvimento da interface de usuário.
+- Jectpack Compose - Desenvolvimento da interface de usuário.
 
 ## Autor 
 
