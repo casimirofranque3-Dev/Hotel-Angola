@@ -6,6 +6,9 @@ Este projeto apresenta uma proposta visual de uma plataforma dedicada à explora
 
 - Jectpack Compose - Desenvolvimento da interface de usuário.
 
+## Estado do projeto
+Projeto desenvolvido com foco na interface visual e na experiência de utilização (UI/UX). As funcionalidades apresentadas representam uma proposta de aplicação para o sector turístico angolano.
+
 ## Autor 
 
 Casimiro Franque
